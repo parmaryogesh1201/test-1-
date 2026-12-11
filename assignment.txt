@@ -1,0 +1,7 @@
+devops practical 2 
+
+this file is created to
+understand git hub branching and pull request.
+
+branch name : devops
+repository name : test-1
